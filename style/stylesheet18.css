@@ -1,0 +1,182 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: plum;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-image: url('../img/luchtfoto2.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.koptekst {
+  font-size: 2em;
+  margin: 0;
+}
+
+[class*="col-"] {
+float: left;
+padding: 15px;
+box-sizing: border-box;
+}
+
+.row::after,
+#middengedeelte::after,
+.artikelen::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+#middengedeelte {
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  overflow: hidden;
+}
+
+.links {
+  background-color: red;
+  padding: 20px;
+  color: yellow;
+}
+
+.rechts {
+  background-color: blue;
+  padding: 20px;
+  color: yellow;  
+}
+
+ h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.2em;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+p {
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  margin: 8px 0;
+}
+
+.artikelen {
+    width: 100%;
+}
+
+ article {
+    
+width: 100%;
+margin-bottom: 20px;
+overflow: hidden;
+}
+
+article .tekst {
+    float: left;
+    width: 60%;
+    min-width: 150px;
+}
+
+article .foto {
+    float: right;
+    width: 35%;
+    min-width: 150px;
+    text-align: right;
+}
+
+article img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+article:nth-child(2n) {
+    margin-right: 0;
+}
+
+footer {
+  color: black;
+  text-align: center;
+  padding: 10px 0;
+  width: 100%;
+  bottom: 0;
+  font-size: small;
+}
+
+@media (max-width: 768px) {
+    .links,
+    .rechts {
+        float: none;
+        width: 100%;
+    }
+    
+    article {
+        float: none;
+        width: 100%;
+        margin: 0;
+        overflow: hidden;
+    }
+}
+
+@media (min-width: 768px) {
+  body {
+    background-color: plum;
+  }
+
+  .links {
+    float: left;
+    width: 25%;
+  }
+
+  .rechts {
+    float: left;
+    width: 75%;
+  }
+
+  article {
+    float: left;
+    width: 48%;
+    margin-right: 4%;
+  }
+ 
+  article:nth-child(2n) {
+    margin-right: 0;
+  }
+
+}
+
+
+
+
+
